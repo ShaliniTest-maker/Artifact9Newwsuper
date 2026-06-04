@@ -1,0 +1,22 @@
+{
+  "name": "artifact9newwsuper",
+  "version": "1.0.0",
+  "description": "A minimal Node.js tutorial server using Express.js that exposes two plain-text HTTP GET endpoints.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "node",
+    "tutorial"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
